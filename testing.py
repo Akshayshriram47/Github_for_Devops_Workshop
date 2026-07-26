@@ -1,1 +1,1 @@
-print "Hey GIT wait and watch i am coming............."
+print "hey git makqsad yaad rakahan"
