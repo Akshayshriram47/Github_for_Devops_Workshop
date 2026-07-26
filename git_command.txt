@@ -20,3 +20,25 @@
   21        0.053 git restore  testing.py
   22        0.045 git status
   23        0.037 git status
+    25        0.035 git status
+  26        0.055 git add git_command.txt
+  27        0.036 git status
+  28        0.088 git commit -m " all commands that we are using all …
+  29        0.037 git status
+  30       11.152 git remote add origin https://github.com/Akshayshri…
+  31        0.057 git remote -v
+  32        0.059 git remote set url origin
+  33        0.034 git remote -v
+  34        0.166 git remote set-url origin https://ghp_AlqUSVQLyK4DE…
+  35        0.034 git remote -v
+  36        0.162 git push -u origin master
+  37        0.099 git push origin master
+  38        0.036 git status
+  39        0.034 git remote -v
+  40        0.033 git remote -v
+  41        0.057 git remote set-url origin https://ghp_AlqUSVQLyK4DE…
+  42        0.033 git remote -v
+  43        0.032 git remote -v
+  44        0.076 git push origin master
+  45        0.357 git branch
+  46        2.182 git push origin main
